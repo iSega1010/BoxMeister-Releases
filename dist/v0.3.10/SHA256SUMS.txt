@@ -1,0 +1,2 @@
+5d02c69602ed2dc4604ac5dfb4415e583ba2fa7607674cb9818892ff3a0cda43  BoxMeisterSetup.exe
+e385290beada9990ddeadcaa06659de094c200e27c0a276254a5cbb35302aadd  BoxMeister-Kompas22-x64.zip
